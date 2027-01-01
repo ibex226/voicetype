@@ -1,0 +1,11 @@
+# Dictionary: names and terms that speech recognition tends to misspell.
+#
+#   correct spelling | how it is heard, comma separated (optional)
+#   Кириллица / Latin | variants      two spellings: Cyrillic is used in Russian
+#                                     speech, Latin in all other languages
+#
+# Lines starting with # are comments. Restart the server after editing.
+Керем / Kerem | Кирем, Karem
+Дерья / Derya | Дерия
+GitHub | гитхаб, гит хаб
+Docker | докер

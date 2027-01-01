@@ -1,0 +1,20 @@
+services:
+  voicetype:
+    build:
+      context: .
+      args:
+        LOCAL_WHISPER: "${LOCAL_WHISPER:-0}"
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      HF_HOME: /app/data/models
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "127.0.0.1:8787:8787"
+    volumes:
+      - ./dictionary.txt:/app/dictionary.txt:ro
+      - ./downloads:/app/downloads:ro
+      - data:/app/data
+volumes:
+  data:

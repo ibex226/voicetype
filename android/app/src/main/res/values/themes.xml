@@ -1,0 +1,14 @@
+<resources>
+    <!-- Material 3 в цветах компании: синий — основной, оранжевый — акценты. -->
+    <style name="Theme.VoiceType" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_navy</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#D8E2F2</item>
+        <item name="colorOnPrimaryContainer">@color/brand_navy_dark</item>
+        <item name="colorSecondary">@color/brand_orange</item>
+        <item name="colorOnSecondary">#231A00</item>
+        <item name="colorSecondaryContainer">#FFE3B0</item>
+        <item name="colorOnSecondaryContainer">#3A2A00</item>
+        <item name="colorTertiary">@color/brand_navy_light</item>
+    </style>
+</resources>

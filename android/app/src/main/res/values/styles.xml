@@ -1,0 +1,29 @@
+<resources>
+    <style name="SectionLabel" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">22dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+    </style>
+
+    <!-- Выбор одного варианта: кнопка шириной по слову, не влезла — уходит на новую строку. -->
+    <style name="ChoiceChip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textAppearance">?attr/textAppearanceTitleMedium</item>
+        <item name="chipMinHeight">44dp</item>
+        <item name="chipStartPadding">10dp</item>
+        <item name="chipEndPadding">10dp</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/choice_stroke</item>
+        <item name="checkedIconTint">?attr/colorSecondary</item>
+        <item name="shapeAppearance">@style/ChoiceChipShape</item>
+    </style>
+
+    <style name="ChoiceChipShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+</resources>

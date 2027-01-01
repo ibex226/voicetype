@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="VoiceType">
+  <title>VoiceType</title>
+  <!-- Цвета VoiceType: тёмно-синий фон, оранжевая звуковая дорожка. -->
+  <rect width="512" height="512" rx="112" ry="112" fill="#1F365C"/>
+  <g fill="#EE9A00">
+    <rect x="73"  y="181" width="46" height="150" rx="23"/>
+    <rect x="153" y="121" width="46" height="270" rx="23"/>
+    <rect x="233" y="66"  width="46" height="380" rx="23"/>
+    <rect x="313" y="121" width="46" height="270" rx="23"/>
+    <rect x="393" y="181" width="46" height="150" rx="23"/>
+  </g>
+</svg>

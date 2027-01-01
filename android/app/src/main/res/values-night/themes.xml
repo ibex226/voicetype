@@ -1,0 +1,13 @@
+<resources>
+    <!-- Тёмная тема: на тёмном фоне ведущим становится оранжевый, синий уходит в подложку. -->
+    <style name="Theme.VoiceType" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#9DBBEC</item>
+        <item name="colorOnPrimary">@color/brand_navy_dark</item>
+        <item name="colorPrimaryContainer">@color/brand_navy</item>
+        <item name="colorOnPrimaryContainer">#D8E2F2</item>
+        <item name="colorSecondary">@color/brand_orange_light</item>
+        <item name="colorOnSecondary">#3A2A00</item>
+        <item name="colorSecondaryContainer">#5A4200</item>
+        <item name="colorOnSecondaryContainer">#FFE3B0</item>
+    </style>
+</resources>

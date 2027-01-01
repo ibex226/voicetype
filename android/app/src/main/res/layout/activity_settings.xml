@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorSurface"
+        app:navigationIcon="@drawable/ic_back"
+        app:title="@string/settings" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView style="@style/SectionLabel" android:text="@string/section_connection" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/server_address"
+                app:boxCornerRadiusBottomEnd="14dp"
+                app:boxCornerRadiusBottomStart="14dp"
+                app:boxCornerRadiusTopEnd="14dp"
+                app:boxCornerRadiusTopStart="14dp"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/serverUrl"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textUri"
+                    android:singleLine="true" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:hint="@string/login"
+                app:boxCornerRadiusBottomEnd="14dp"
+                app:boxCornerRadiusBottomStart="14dp"
+                app:boxCornerRadiusTopEnd="14dp"
+                app:boxCornerRadiusTopStart="14dp"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/login"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:autofillHints="username"
+                    android:digits="abcdefghijklmnopqrstuvwxyz0123456789._@-"
+                    android:singleLine="true" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:hint="@string/password"
+                app:endIconMode="password_toggle"
+                app:boxCornerRadiusBottomEnd="14dp"
+                app:boxCornerRadiusBottomStart="14dp"
+                app:boxCornerRadiusTopEnd="14dp"
+                app:boxCornerRadiusTopStart="14dp"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/password"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textPassword"
+                    android:singleLine="true" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/save"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    app:cornerRadius="16dp"
+                    android:text="@string/sign_in" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/check"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    app:cornerRadius="16dp"
+                    android:text="@string/check" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textIsSelectable="true" />
+
+            <TextView style="@style/SectionLabel" android:text="@string/section_stt_language" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/langGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="8dp"
+                app:chipSpacingVertical="0dp"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/langRu" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Русский" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/langEn" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="English" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/langTr" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Türkçe" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/langAuto" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mic_auto" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary"
+                android:text="@string/lang_hint" />
+
+            <TextView style="@style/SectionLabel" android:text="@string/section_translate" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary"
+                android:text="@string/translate_hint" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/translateGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="8dp"
+                app:chipSpacingVertical="0dp"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/trOff" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/translate_off" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/trRu" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Русский" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/trEn" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="English" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/trTr" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Türkçe" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <TextView style="@style/SectionLabel" android:text="@string/section_processing" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/modeGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="8dp"
+                app:chipSpacingVertical="0dp"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/modeClean" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mode_clean" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/modePunct" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mode_punct" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/modeRaw" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mode_raw" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <TextView style="@style/SectionLabel" android:text="@string/section_limit" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/limitGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="8dp"
+                app:chipSpacingVertical="0dp"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/limit30" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/limit_30" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/limit60" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/limit_60" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/limit120" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/limit_120" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/limit300" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/limit_300" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary"
+                android:text="@string/limit_hint" />
+
+            <TextView style="@style/SectionLabel" android:text="@string/section_bubble" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:text="@string/follow_field" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/showGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="8dp"
+                app:chipSpacingVertical="0dp"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/showKeyboard" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/show_keyboard" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/showField" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/show_field" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/showAlways" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/show_always" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary"
+                android:text="@string/follow_field_hint" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary"
+                android:text="@string/bubble_size" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/sizeGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="8dp"
+                app:chipSpacingVertical="0dp"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/size48" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/size_s" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/size56" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/size_m" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/size72" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/size_l" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/size88" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/size_xl" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/batteryBtn" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:cornerRadius="16dp" android:text="@string/battery_setup" />
+
+            <TextView style="@style/SectionLabel" android:text="@string/section_mic" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/micGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="8dp"
+                app:chipSpacingVertical="0dp"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/micAuto" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mic_auto" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/micPhone" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mic_phone" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/micHeadset" style="@style/ChoiceChip"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mic_headset" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <TextView
+                android:id="@+id/micNow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary"
+                android:text="@string/mic_headset_off" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary"
+                android:text="@string/mic_hint" />
+
+            <TextView style="@style/SectionLabel" android:text="@string/section_sounds" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/soundsSwitch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/sounds_on" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary"
+                android:text="@string/sounds_hint" />
+
+            <TextView style="@style/SectionLabel" android:text="@string/section_permissions" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/permMic" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                app:cornerRadius="16dp" android:text="@string/perm_mic_full" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/permOverlay" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:cornerRadius="16dp" android:text="@string/perm_overlay_full" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/permAccess" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:cornerRadius="16dp" android:text="@string/perm_insert_full" />
+
+            <TextView style="@style/SectionLabel" android:text="@string/section_report" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary"
+                android:text="@string/report_intro" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/reportBtn" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/report_title" />
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?android:attr/textColorSecondary"
+                android:text="@string/perm_insert_hint" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

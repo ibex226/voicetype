@@ -1,0 +1,9 @@
+<resources>
+    <!-- Цвета VoiceType: тёмно-синий и оранжевый из логотипа компании. -->
+    <color name="brand_navy">#1F365C</color>
+    <color name="brand_navy_dark">#16294A</color>
+    <color name="brand_navy_light">#2E4D80</color>
+    <color name="brand_orange">#EE9A00</color>
+    <color name="brand_orange_light">#FFB536</color>
+    <color name="launcher_bg">#1F365C</color>
+</resources>

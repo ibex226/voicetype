@@ -1,0 +1,4 @@
+# Only when STT_ENGINE=local (faster-whisper on CPU/GPU)
+-r requirements.txt
+faster-whisper>=1.1
+cryptography>=43
